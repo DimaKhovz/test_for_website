@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тест-помощник для выбора сайта</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="card">
+      <div class="header">
+        <div>
+          <h1>Тест-помощник</h1>
+          <p>Ответьте на несколько вопросов, и мы поможем понять, какой сайт вам нужен.</p>
+        </div>
+        <div class="badge">5–7 минут</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-text" id="progressText">Вопрос 1 из 10</div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div id="quiz">
+        <h2 id="questionText"></h2>
+        <div id="options" class="options"></div>
+
+        <div id="customAnswerWrap" class="custom-answer-wrap hidden">
+          <label for="customAnswer" id="customAnswerLabel">Ваш ответ</label>
+          <textarea id="customAnswer" rows="4" placeholder="Напишите свой вариант..."></textarea>
+        </div>
+
+        <div class="actions">
+          <button id="prevBtn" class="btn secondary">Назад</button>
+          <button id="nextBtn" class="btn primary">Дальше</button>
+        </div>
+      </div>
+
+      <div id="result" class="hidden">
+        <h2>Ваш результат</h2>
+        <div class="result-box">
+          <pre id="resultText"></pre>
+        </div>
+
+        <div class="actions">
+          <button id="copyBtn" class="btn primary">Скопировать результат</button>
+          <button id="restartBtn" class="btn secondary">Пройти ещё раз</button>
+        </div>
+
+        <div id="copyStatus" class="copy-status"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
